@@ -1,6 +1,10 @@
 ActiveAdmin.register Customer do
   permit_params :full_name, :phone_number, :email_address, :notes, :image
 
+  controller do
+  include Rails.application.routes.url_helpers
+  end
+
   index do
     selectable_column
     id_column
