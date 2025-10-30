@@ -1,0 +1,12 @@
+<div class="box has-text-centered">
+  <figure class="image is-128x128 is-inline-block">
+    <% if customer.image.attached? %>
+      <%= image_tag url_for(customer.image), alt: customer.full_name, class: "is-rounded" %>
+    <% end %>
+  </figure>
+
+  <h2 class="title is-4 mt-3"><%= customer.full_name %></h2>
+  <p class="subtitle is-6"><%= customer.email_address %></p>
+  <p><strong>Phone:</strong> <%= customer.phone_number %></p>
+  <p><strong>Notes:</strong> <%= customer.notes %></p>
+</div>
